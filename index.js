@@ -15,7 +15,7 @@ course.students.push('Ivan', 'Andrew');
 course.isActive = false;
 course.price = '5000';
 course.details.startDate = '14 September';
-delete course.format;
+delete course.details.format;
 
 console.log(course.title);
 console.log(course.teacher);
@@ -36,7 +36,7 @@ const user = {
   city: city,
   email: email,
   getInfo() {
-    return `${user.name} is ${user.age} years old and lives in ${user.city}.`;
+    return `${this.name} is ${this.age} years old and lives in ${this.city}.`;
   },
 };
 
@@ -129,7 +129,7 @@ const account = {
 
 Object.defineProperty(account, 'role', {
   value: 'admin',
-  variable: false,
+  writable: false,
   enumerable: false,
   configurable: false,
 });
